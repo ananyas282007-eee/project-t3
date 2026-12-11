@@ -16,3 +16,6 @@ frontend/dist/
 
 # Vercel
 .vercel/
+
+.vercel
+.env*
